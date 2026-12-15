@@ -1,0 +1,42 @@
+{
+  "id": "/?source=pwa",
+  "name": "SukoonSpace - Peaceful AI Sanctuary",
+  "short_name": "SukoonSpace",
+  "description": "A cozy nocturnal sanctuary featuring mood-reactive lo-fi soundscapes, interactive rainy and garden windows, and calming visual spaces for focus and relaxation.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "any",
+  "theme_color": "#06070e",
+  "background_color": "#06070e",
+  "lang": "en",
+  "dir": "ltr",
+  "prefer_related_applications": false,
+  "categories": [
+    "entertainment",
+    "health",
+    "lifestyle",
+    "personalization",
+    "productivity"
+  ],
+  "icons": [
+    {
+      "src": "/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/icon-maskable.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}

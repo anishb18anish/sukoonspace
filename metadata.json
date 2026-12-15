@@ -1,0 +1,6 @@
+{
+  "name": "Chill Zone",
+  "description": "An immersive Cyberpunk Zen sanctuary with ambient soundscapes, customized study rooms, an interactive breathing guide, focus timer, and an AI companion.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
