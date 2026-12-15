@@ -1,12 +1,12 @@
 {
   "projectId": "arched-fire-9dzmz",
-  "appId": "1:665512907746:web:9c572f82876efb6c28dfbb",
-  "apiKey": "AIzaSyDGnSlNfIIVv0aquACSs9-TcgXIblFRXRM",
+  "appId": "api_id",
+  "apiKey": "api_key",
   "authDomain": "arched-fire-9dzmz.firebaseapp.com",
   "firestoreDatabaseId": "ai-studio-chillzone-2d0a5b2a-0436-4343-a823-9948a483d169",
   "storageBucket": "arched-fire-9dzmz.firebasestorage.app",
-  "messagingSenderId": "665512907746",
+  "messagingSenderId": "12345",
   "measurementId": "",
-  "oAuthClientId": "665512907746-48jb9j8d7oasraad37tn9f37vvakdl9r.apps.googleusercontent.com",
+  "oAuthClientId": "abc12345.apps.googleusercontent.com",
   "recaptchaSiteKey": ""
 }
